@@ -13,7 +13,7 @@ A stronger SDP bound is highlighted in bold with the previous bound in parenthes
 | **n $\backslash$ $\delta$** | **2**               | **3**                               | **4**                           | **5**                         | **6**             | **7**     | **8**             |
 |-----------------------------|-----------------|---------------------------------|-----------------------------|---------------------------|---------------|-------|---------------|
 | **6**                       | 16              | $2^\alpha$                      | 1                           | 0                         | 0             | 0     | 0             |
-| **7**                       | 24 - 26         | 2 - 3                           | 0                           | 0                         | 0             | 0     | 0             |
+| **7**                       | 24 - **25**(26) | 2 - 3                           | 0                           | 0                         | 0             | 0     | 0             |
 | **8**                       | 64              | **8**(9)                   | 1                           | 0                         | 0             | 0     | 0             |
 | **9**                       | 100 - 112       | 12 - 13                         | 1                           | 0                         | 0             | 0     | 0             |
 | **10**                      | 256             | 24                              | **4**(5)               | 0                         | 0             | 0     | 0             |
@@ -34,7 +34,7 @@ $$ (\!(6,1,3)\!)_2 \,,  \quad  (\!(11,41,3)\!)_2 \,,  \quad  (\!(14,290,3)\!)_2 
  (\!(14,8,5)\!)_2 \,,   \quad  (\! (15,135,4)\!)_2\,, \quad (\!(17,57,5)\!)_2 \,, \quad (\!(19,7314,3)\!)_2 \,.$$
 
 ## Updates since 10 March 2026:
-(none)
+- `((7, 26, 2))_2` ruled out unconditionally (`24 - **25**(26)`) via coupled 3-copy + partial-trace complement SDP certificates and Lean 4 formalization **[Xia26]**.
 
 ## References
 
@@ -45,6 +45,8 @@ are based on the SDP framework developed in
 **[MNH24]** Gerard Anglès Munné, Andrew Nemec, Felix Huber, *SDP bounds on quantum codes*, [arXiv:2408.10323](https://arxiv.org/abs/2408.10323)
 
 **[MH46]** Gerard Anglès Munné, Felix Huber, *SDP bounds on quantum codes: rational certificates*, [arXiv:2603.19901](https://arxiv.org/abs/2603.19901)
+
+**[Xia26]** Chucheng Xiang, *No General $((7, 26, 2))_2$ Quantum Error-Correcting Code Exists: A Machine-Checked Proof of $24 \le K_{\max}^{(2)}(7, 2) \le 25$*, [doi:10.5281/zenodo.25004278](https://doi.org/10.5281/zenodo.25004278) ([code & Lean 4 proof](https://github.com/xccElephant/quantum-code-7-25-2-lean/tree/v1.0.1))
 
 ### Lower bounds 
 
